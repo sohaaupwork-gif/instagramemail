@@ -1,0 +1,16 @@
+{
+  "name": "instagram-username-enricher",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Low-cost independent Instagram username/profile enricher for Apify",
+  "dependencies": {
+    "apify": "^3.4.2",
+    "got-scraping": "^4.1.2",
+    "cheerio": "^1.1.2",
+    "franc-min": "^6.2.0",
+    "p-limit": "^7.1.1"
+  },
+  "scripts": {
+    "start": "node src/main.js"
+  }
+}
