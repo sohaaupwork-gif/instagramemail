@@ -1,0 +1,63 @@
+{
+  "title": "Instagram Username Enricher Input",
+  "description": "Paste Instagram usernames or profile URLs. One per line is easiest.",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "usernames": {
+      "title": "Instagram usernames / URLs",
+      "type": "array",
+      "description": "Examples: username, @username, https://www.instagram.com/username/",
+      "editor": "stringList",
+      "default": []
+    },
+    "maxConcurrency": {
+      "title": "Concurrency",
+      "type": "integer",
+      "description": "Higher is faster but can trigger Instagram rate limits. Start around 5-10.",
+      "default": 8,
+      "minimum": 1,
+      "maximum": 30
+    },
+    "findEmailOnWebsite": {
+      "title": "Find public email on linked website",
+      "type": "boolean",
+      "description": "Checks the public website linked from the Instagram profile if no email is found on the profile.",
+      "default": true
+    },
+    "websitePagesToCheck": {
+      "title": "Maximum website pages",
+      "type": "integer",
+      "description": "Homepage plus likely Contact/About pages. Keep low for speed and cost.",
+      "default": 3,
+      "minimum": 1,
+      "maximum": 5
+    },
+    "onlyWithEmail": {
+      "title": "Save only profiles with email",
+      "type": "boolean",
+      "default": false
+    },
+    "useApifyProxy": {
+      "title": "Use Apify Proxy",
+      "type": "boolean",
+      "description": "Leave off for lowest cost. Enable if Instagram starts returning 401/403/429.",
+      "default": false
+    },
+    "proxyGroups": {
+      "title": "Apify Proxy groups",
+      "type": "array",
+      "description": "Optional. Example: RESIDENTIAL. Only used when Use Apify Proxy is enabled.",
+      "editor": "stringList",
+      "default": []
+    },
+    "retryCount": {
+      "title": "Retries per username",
+      "type": "integer",
+      "default": 2,
+      "minimum": 0,
+      "maximum": 5
+    }
+  },
+  "required": ["usernames"]
+}

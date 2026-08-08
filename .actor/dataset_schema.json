@@ -1,0 +1,38 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "Full Name": { "type": "string" },
+    "Followers": { "type": "integer" },
+    "Bio": { "type": "string" },
+    "Email": { "type": "string" },
+    "Country": { "type": "string" },
+    "Language": { "type": "string" },
+    "Website": { "type": "string" },
+    "Profile": { "type": "string" },
+    "Username": { "type": "string" },
+    "Status": { "type": "string" }
+  },
+  "views": {
+    "overview": {
+      "title": "Instagram Profiles",
+      "transformation": {
+        "fields": [
+          "Full Name",
+          "Followers",
+          "Bio",
+          "Email",
+          "Country",
+          "Language",
+          "Website",
+          "Profile",
+          "Username",
+          "Status"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {}
+      }
+    }
+  }
+}

@@ -1,1 +1,15 @@
-
+{
+  "actorSpecification": 1,
+  "name": "instagram-username-enricher",
+  "title": "Instagram Username Enricher",
+  "description": "Independent low-cost Instagram profile and public email enricher.",
+  "version": "1.0",
+  "build": {
+    "dockerfile": "../Dockerfile"
+  },
+  "input": "./input_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "output": "./output_schema.json"
+}
